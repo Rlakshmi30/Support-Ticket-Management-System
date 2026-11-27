@@ -178,9 +178,19 @@ Both the frontend and backend servers should be running.
 
 API endpoint details are available in the backend README.
 
-## Deployment
+## Live Deployment
 
-Live deployment: Pending
+Frontend:
+https://support-ticket-management-system-three.vercel.app
+
+Backend:
+https://support-ticket-management-system-s1h1.onrender.com
+
+The application is deployed using Vercel,
+Render and PostgreSQL.
+
+The free backend may take some time to start.
+The free database expires on December 27, 2026.
 
 ## Future Improvements
 
