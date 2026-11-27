@@ -1,0 +1,13 @@
+import { Pool } from 'pg';
+import 'dotenv/config';
+
+export const pool = new Pool({
+    connectionString: process.env.DATABASE_URL,
+});
+pool.on ('connect', () => {
+    console.log('Connected to PostgresSQL database!');
+});
+
+pool.on('error', (error: Error) => {
+    console.log('Unexpected database errors:', error);
+});
